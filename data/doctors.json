@@ -1,0 +1,97 @@
+[
+    {
+        "id": "DOC001",
+        "name": "Dr. Rajesh Kumar",
+        "specialization": "cardiologist",
+        "display_specialization": "Cardiologist",
+        "working_hours": {
+            "start": "07:00",
+            "end": "16:00",
+            "lunch_break": "12:00-13:00"
+        },
+        "slot_duration_minutes": 60,
+        "available_days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ]
+    },
+    {
+        "id": "DOC002",
+        "name": "Dr. Priya Patel",
+        "specialization": "dermatologist",
+        "display_specialization": "Dermatologist",
+        "working_hours": {
+            "start": "07:00",
+            "end": "16:00",
+            "lunch_break": "12:00-13:00"
+        },
+        "slot_duration_minutes": 60,
+        "available_days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ]
+    },
+    {
+        "id": "DOC003",
+        "name": "Dr. Amit Sharma",
+        "specialization": "orthopedic surgeon",
+        "display_specialization": "Orthopedic Surgeon",
+        "working_hours": {
+            "start": "07:00",
+            "end": "16:00",
+            "lunch_break": "12:00-13:00"
+        },
+        "slot_duration_minutes": 60,
+        "available_days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ]
+    },
+    {
+        "id": "DOC004",
+        "name": "Dr. Sneha Reddy",
+        "specialization": "pediatrician",
+        "display_specialization": "Pediatrician",
+        "working_hours": {
+            "start": "07:00",
+            "end": "16:00",
+            "lunch_break": "12:00-13:00"
+        },
+        "slot_duration_minutes": 60,
+        "available_days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ]
+    },
+    {
+        "id": "DOC005",
+        "name": "Dr. Arun Menon",
+        "specialization": "general physician",
+        "display_specialization": "General Physician",
+        "working_hours": {
+            "start": "07:00",
+            "end": "16:00",
+            "lunch_break": "12:00-13:00"
+        },
+        "slot_duration_minutes": 60,
+        "available_days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ]
+    }
+]

@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: assistant-config
+data:
+  APP_PORT: "8000"
+  DEBUG: "False"
+  LOG_LEVEL: "WARNING"
+  BASE_URL: "https://hospital-ai.yourdomain.com"
+  ENABLE_SSL: "True"
+  HOSPITAL_NAME: "City General Hospital"
+  VOICE_ID: "female_professional_01"
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: assistant-secrets
+type: Opaque
+data:
+  # Base64 encoded values
+  SARVAM_API_KEY: "UmVwbGFjZVdpdGhSZWFsS2V5"
+  TWILIO_ACCOUNT_SID: "QUNYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFh"
+  TWILIO_AUTH_TOKEN: "ZFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFh"
+  TWILIO_PHONE_NUMBER: "KzEyMzQ1Njc4OTA="

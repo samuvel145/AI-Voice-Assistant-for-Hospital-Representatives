@@ -1,0 +1,17 @@
+{
+    "id": "e5f6-g7h8-i9j0-k1l2",
+    "name": "Hospital AI - Environment Template",
+    "values": [
+        {
+            "key": "base_url",
+            "value": "http://localhost:8000",
+            "enabled": true
+        },
+        {
+            "key": "sarvam_api_key",
+            "value": "YOUR_SARVAM_KEY",
+            "enabled": true
+        }
+    ],
+    "_postman_variable_scope": "environment"
+}

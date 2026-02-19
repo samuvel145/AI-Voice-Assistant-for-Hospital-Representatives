@@ -1,0 +1,8 @@
+.env
+.env.production
+.pytest_cache/
+__pycache__/
+*.pyc
+*.log
+logs/
+Hospital_AI_Call_Assistant_PRD.md

@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hospital-ai-assistant
+  labels:
+    app: hospital-ai-assistant
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: hospital-ai-assistant
+  template:
+    metadata:
+      labels:
+        app: hospital-ai-assistant
+    spec:
+      containers:
+      - name: assistant
+        image: yourregistry.com/hospital-ai-assistant:latest
+        ports:
+        - containerPort: 8000
+        envFrom:
+        - configMapRef:
+            name: assistant-config
+        - secretRef:
+            name: assistant-secrets
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 8000
+          initialDelaySeconds: 30
+          periodSeconds: 30
+        readinessProbe:
+          httpGet:
+            path: /readiness
+            port: 8000
+          initialDelaySeconds: 15
+          periodSeconds: 10
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "200m"
+          limits:
+            memory: "512Mi"
+            cpu: "500m"
